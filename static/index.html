@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professor Brief</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎓 Professor Brief</h1>
+
+    <p class="subtitle">
+        교수님 맞춤 AI 브리핑 서비스
+    </p>
+
+    <div class="card">
+
+<label>교수님 성함</label>
+
+<input
+    type="text"
+    id="professor"
+    placeholder="예: 김철수"
+    style="margin-bottom:20px;"
+/>
+
+        <h2>관심 분야 선택</h2>
+
+        <select id="field">
+            <option value="AI">🤖 AI</option>
+            <option value="Network">🌐 네트워크</option>
+            <option value="Database">🗄 데이터베이스</option>
+            <option value="Security">🔒 정보보안</option>
+            <option value="Economics">📊 경제</option>
+        </select>
+
+        <button id="briefingBtn">
+            🚀 오늘의 브리핑 생성
+        </button>
+
+        <button id="downloadBtn">
+            📄 PDF 다운로드
+        </button>
+
+    </div>
+
+    <div id="result" class="result">
+
+        아직 브리핑을 생성하지 않았습니다.
+
+    </div>
+
+</div>
+
+<script src="/static/app.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+</body>
+</html>
